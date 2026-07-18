@@ -1,0 +1,6 @@
+{
+  "name": "AI Travel Planner",
+  "description": "A comprehensive AI-powered travel planner that generates personalized itineraries, budget estimations, packing checklists, and hotel suggestions, featuring a dedicated Content Creator Mode and an accessible Simple View.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
